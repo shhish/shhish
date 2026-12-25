@@ -1,10 +1,10 @@
 This is what I build in my own time that might be useful to someone else. Most of it runs on a Mac mini at home.
 
 <p align="center">
-<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-home.gif" alt="Turning on a light on Orb" width="23%"></a>
-<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-agents.gif" alt="Answering an AI agent on Orb" width="23%"></a>
-<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-beads.gif" alt="Beads settling into the time on Orb" width="23%"></a>
-<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-games.gif" alt="Marble and Snake on Orb" width="23%"></a>
+<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-say.gif" alt="Saying a to-do to Orb, then turning the edge to change its day" width="23%"></a>
+<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-light.gif" alt="Turning the edge of Orb to dim the living room" width="23%"></a>
+<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-ask.gif" alt="Answering a question from Claude on Orb" width="23%"></a>
+<a href="https://github.com/shhish/orb"><img src="https://raw.githubusercontent.com/shhish/orb/main/docs/readme/orb-vault.gif" alt="Vault, a puzzle on Orb" width="23%"></a>
 </p>
 
 **[Orb](https://github.com/shhish/orb)**<br/>
